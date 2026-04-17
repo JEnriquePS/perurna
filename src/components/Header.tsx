@@ -39,7 +39,10 @@ export function Header({ poller }: HeaderProps) {
     <header className="sticky top-0 z-20 bg-surface-base border-b border-surface-border">
       {/* Main row: PERURNA + ticker */}
       <div className="max-w-screen-2xl mx-auto px-4 py-2 flex items-center gap-3 min-w-0">
-        <span className="text-brand-red font-bold text-xl tracking-widest flex-shrink-0">PERURNA</span>
+        <span className="flex items-center gap-1.5 flex-shrink-0">
+          <img src="/perurna/favicon.svg" alt="" aria-hidden="true" className="w-5 h-5" />
+          <span className="text-brand-red font-bold text-xl tracking-widest">PERURNA</span>
+        </span>
         <span className="text-text-secondary flex-shrink-0" aria-hidden="true">|</span>
 
         {/* Inline ticker */}
