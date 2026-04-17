@@ -1,7 +1,7 @@
 import type { StoredSnapshot } from './store';
 
 const ELECTION_ID = 10;
-const BASE = import.meta.env.VITE_ONPE_BASE ?? '/onpe';
+const BASE = import.meta.env.VITE_ONPE_BASE || '/onpe';
 const TOTALS_URL = `${BASE}/presentacion-backend/resumen-general/totales?idEleccion=${ELECTION_ID}&tipoFiltro=eleccion`;
 const CANDIDATES_URL = `${BASE}/presentacion-backend/eleccion-presidencial/participantes-ubicacion-geografica-nombre?idEleccion=${ELECTION_ID}&tipoFiltro=eleccion`;
 
