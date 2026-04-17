@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="6" fill="#0A0A0A"/>
+
+  <!-- Knob -->
+  <ellipse cx="16" cy="2.5" rx="1.5" ry="1.5" fill="#DC2626"/>
+
+  <!-- Lid -->
+  <path d="M 12.5 4 Q 16 2.5 19.5 4 L 19.5 5.5 Q 16 7 12.5 5.5 Z" fill="#B91C1C"/>
+
+  <!-- Collar -->
+  <rect x="11.5" y="5.5" width="9" height="2" rx="0.5" fill="#991B1B"/>
+
+  <!-- Neck -->
+  <path d="M 13 7.5 L 19 7.5 L 19 10 L 13 10 Z" fill="#DC2626"/>
+
+  <!-- Body: más delgado -->
+  <path d="
+    M 13 10
+    C 9.5 11.5, 7.5 15.5, 7.5 19.5
+    C 7.5 23.5, 9.5 27, 12 28
+    L 20 28
+    C 22.5 27, 24.5 23.5, 24.5 19.5
+    C 24.5 15.5, 22.5 11.5, 19 10
+    Z
+  " fill="#DC2626"/>
+
+  <!-- Base -->
+  <rect x="11.5" y="28" width="9" height="1.5" rx="0.5" fill="#B91C1C"/>
+  <rect x="10.5" y="29.5" width="11" height="1.5" rx="0.75" fill="#991B1B"/>
+
+  <!-- Franja blanca diagonal -->
+  <clipPath id="urnClip">
+    <path d="M 13 10 C 9.5 11.5 7.5 15.5 7.5 19.5 C 7.5 23.5 9.5 27 12 28 L 20 28 C 22.5 27 24.5 23.5 24.5 19.5 C 24.5 15.5 22.5 11.5 19 10 Z"/>
+  </clipPath>
+  <rect x="-30" y="16" width="90" height="5" fill="white" transform="rotate(-35 16 19)" clip-path="url(#urnClip)"/>
+</svg>
